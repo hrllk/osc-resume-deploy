@@ -2,8 +2,9 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: demo-app
 resources:
-  - ../../base
+- ../../base
 # Jenkins 가 이 줄을 고쳐서 커밋한다: kustomize edit set image
 images:
-  - name: ghcr.io/hrllk/osc-resume
-    newTag: f68ed7a30cbe
+- name: ghcr.io/hrllk/osc-resume
+  newName: ghcr.io/hrllk/osc-resume
+  newTag: sha-e6a72efc08b3
