@@ -7,4 +7,4 @@ resources:
 images:
 - name: ghcr.io/hrllk/osc-resume
   newName: ghcr.io/hrllk/osc-resume
-  newTag: sha-10b0382e5c40
+  newTag: sha-b3509810007c
